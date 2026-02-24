@@ -42,6 +42,6 @@ ChefAI is an intelligent recipe generation application that creates **unique rec
 
 ---
 
-## 🧠 Example Workflow
+techstack nextjs and neondb
 
  
